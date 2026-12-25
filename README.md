@@ -14,6 +14,7 @@ Curated AI tools, SaaS platforms, startup resources, and profitable startup idea
 | [Uizard](https://uizard.io/) | AI-powered UI design tool |
 | [EasyGen](https://easygen.io/) | AI LinkedIn content generation |
 | [Fireflies.ai](https://fireflies.ai/) | AI meeting transcription tool |
+| [Leadsets](https://www.leadsets.ai/) | B2B contact data API and remote MCP server for AI agents |
 | [Lovable](https://lovable.dev/) | AI coding assistant |
 | [Rezi](https://www.rezi.ai/) | AI resume optimization |
 
